@@ -3,7 +3,7 @@ const timeline = [
     period: '2024 — Present',
     company: 'Freelance Developer',
     role: 'Fullstack Development',
-    location: 'Matipó',
+    location: 'Raul Soares, MG',
     description: 'Building web applications and providing development services for independent clients using React, TypeScript, Node.js, and Python.',
     color: 'rgb(99, 210, 255)',
     tech: ['react', 'typescript', 'nodedotjs', 'python'],
@@ -12,7 +12,7 @@ const timeline = [
     period: '2023 — 2024',
     company: 'Freelance Developer',
     role: 'Fullstack Development',
-    location: 'Brazil',
+    location: 'Matipó, MG',
     description: 'Developed and maintained web applications, REST APIs, and database solutions for small businesses and startups.',
     color: 'rgb(155, 93, 229)',
     tech: ['nodedotjs', 'typescript', 'postgresql', 'docker'],
@@ -23,7 +23,7 @@ const education = [
   {
     school: 'Univértix',
     degree: 'Computer Science — Bachelor\'s',
-    period: '2024 — 2028 · Matipó, Brazil',
+    period: '2024 — 2028 · Matipó, MG',
     color: 'rgb(99, 210, 255)',
   },
 ]
@@ -39,37 +39,37 @@ export default function Experience() {
       <div className="career-map">
         <div className="career-map__inner">
           <img className="career-map__bg" alt="" aria-hidden="true" draggable="false" src="/assets/world-map.svg" />
-          <svg viewBox="0 0 2000 857" className="career-map__overlay" role="img" aria-label="Career journey map showing work and education locations in Brazil">
-            <path d="M 718 560 Q 750 580 780 555" fill="none" stroke="#e76f51" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
-            <path d="M 780 555 Q 810 530 820 510" fill="none" stroke="#2a9d8f" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
-            <path d="M 820 510 Q 760 490 700 540" fill="none" stroke="#e9c46a" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+          <svg viewBox="0 0 2000 857" className="career-map__overlay" role="img" aria-label="Career journey map showing work and education locations in Minas Gerais, Brazil">
+            <path d="M 700 535 Q 730 550 761 572" fill="none" stroke="#e76f51" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+            <path d="M 761 572 Q 758 574 756 577" fill="none" stroke="#2a9d8f" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+            <path d="M 756 577 Q 748 556 740 565" fill="none" stroke="#e9c46a" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
 
             <g>
-              <circle className="career-map__pulse" cx="718" cy="560" r="12" fill="none" stroke="#e76f51" strokeWidth="1.5" />
-              <circle cx="718" cy="560" r="10" fill="none" stroke="#e76f51" strokeWidth="1" opacity="0.3" />
-              <circle className="career-map__pin" cx="718" cy="560" r="5" fill="#e76f51" />
-              <text x="718" y="590" textAnchor="middle" className="career-map__city-label">Matipó</text>
+              <circle className="career-map__pulse" cx="700" cy="535" r="12" fill="none" stroke="#e9c46a" strokeWidth="1.5" />
+              <circle cx="700" cy="535" r="10" fill="none" stroke="#e9c46a" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="700" cy="535" r="5" fill="#e9c46a" />
+              <text x="700" y="520" textAnchor="middle" className="career-map__city-label">Brasília</text>
             </g>
 
             <g>
-              <circle className="career-map__pulse" cx="780" cy="555" r="12" fill="none" stroke="#2a9d8f" strokeWidth="1.5" />
-              <circle cx="780" cy="555" r="10" fill="none" stroke="#2a9d8f" strokeWidth="1" opacity="0.3" />
-              <circle className="career-map__pin" cx="780" cy="555" r="5" fill="#2a9d8f" />
-              <text x="800" y="550" textAnchor="start" className="career-map__city-label">Belo Horizonte</text>
+              <circle className="career-map__pulse" cx="761" cy="572" r="12" fill="none" stroke="#e76f51" strokeWidth="1.5" />
+              <circle cx="761" cy="572" r="10" fill="none" stroke="#e76f51" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="761" cy="572" r="5" fill="#e76f51" />
+              <text x="777" y="576" textAnchor="start" className="career-map__city-label">Matipó</text>
             </g>
 
             <g>
-              <circle className="career-map__pulse" cx="820" cy="510" r="12" fill="none" stroke="#e9c46a" strokeWidth="1.5" />
-              <circle cx="820" cy="510" r="10" fill="none" stroke="#e9c46a" strokeWidth="1" opacity="0.3" />
-              <circle className="career-map__pin" cx="820" cy="510" r="5" fill="#e9c46a" />
-              <text x="820" y="492" textAnchor="middle" className="career-map__city-label">Brasília</text>
+              <circle className="career-map__pulse" cx="756" cy="577" r="12" fill="none" stroke="#2a9d8f" strokeWidth="1.5" />
+              <circle cx="756" cy="577" r="10" fill="none" stroke="#2a9d8f" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="756" cy="577" r="5" fill="#2a9d8f" />
+              <text x="738" y="582" textAnchor="end" className="career-map__city-label">Raul Soares</text>
             </g>
 
             <g>
-              <circle className="career-map__pulse" cx="700" cy="540" r="12" fill="none" stroke="#9b5de5" strokeWidth="1.5" />
-              <circle cx="700" cy="540" r="10" fill="none" stroke="#9b5de5" strokeWidth="1" opacity="0.3" />
-              <circle className="career-map__pin" cx="700" cy="540" r="5" fill="#9b5de5" />
-              <text x="678" y="535" textAnchor="end" className="career-map__city-label">São Paulo</text>
+              <circle className="career-map__pulse" cx="740" cy="565" r="12" fill="none" stroke="#9b5de5" strokeWidth="1.5" />
+              <circle cx="740" cy="565" r="10" fill="none" stroke="#9b5de5" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="740" cy="565" r="5" fill="#9b5de5" />
+              <text x="740" y="548" textAnchor="middle" className="career-map__city-label">Belo Horizonte</text>
             </g>
           </svg>
         </div>
