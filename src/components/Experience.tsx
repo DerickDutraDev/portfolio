@@ -3,7 +3,7 @@ const timeline = [
     period: '2024 — Present',
     company: 'Freelance Developer',
     role: 'Fullstack Development',
-    location: 'Brazil',
+    location: 'Matipó',
     description: 'Building web applications and providing development services for independent clients using React, TypeScript, Node.js, and Python.',
     color: 'rgb(99, 210, 255)',
     tech: ['react', 'typescript', 'nodedotjs', 'python'],
@@ -23,22 +23,10 @@ const education = [
   {
     school: 'Univértix',
     degree: 'Computer Science — Bachelor\'s',
-    period: '2024 — 2028 · Minas Gerais, Brazil',
+    period: '2024 — 2028 · Matipó, Brazil',
     color: 'rgb(99, 210, 255)',
   },
 ]
-
-function WorldMap() {
-  return (
-    <svg className="world-map" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M120 320c8-4 16-6 24-7 6-1 12 0 18 1l12 2c7 2 13 5 19 9 6 4 13 7 20 9 8 2 16 3 24 2 10-1 20-4 29-9l12-7c5-4 11-7 17-9 7-2 14-3 21-3 8 0 16 2 23 6 7 4 15 7 23 9 9 2 18 3 27 2 12-1 24-4 35-9l16-8c7-3 14-5 21-5 8 0 16 2 23 5 8 4 16 7 25 9 10 2 20 3 30 1 12-2 23-6 33-12l12-8c6-4 12-7 18-9 7-2 14-3 21-3 8 0 16 1 24 4 8 3 17 5 26 5 12 0 24-3 34-9l13-8" className="world-map-line" />
-      <path d="M60 200c5-3 11-5 17-5 7 0 14 2 20 5l8 5c4 3 9 5 14 5 6 0 12-2 17-5l6-5c3-3 7-5 11-5 5 0 10 2 14 6l7 6c5 4 11 6 17 6 7 0 14-2 20-6l7-5c4-3 8-5 13-5 5 0 10 2 14 5l9 6c5 3 10 5 16 5 6 0 13-2 18-5l8-5c4-3 9-5 14-5 5 0 10 1 14 4l8 6c5 3 11 5 17 5 6 0 12-2 18-6l7-5c4-3 9-5 14-5 5 0 10 2 14 5l9 6c5 3 10 5 16 5 7 0 13-2 19-6l7-5" className="world-map-line" />
-      <path d="M200 140c4-2 9-3 14-3 6 0 12 2 17 5l6 4c4 2 8 4 13 4 5 0 10-2 14-5l5-4c3-2 7-4 11-4 5 0 10 2 14 5l6 5c4 3 9 4 14 4 6 0 12-2 16-5l5-4c3-2 7-4 11-4 5 0 9 2 13 5l7 5" className="world-map-line" />
-      <circle cx="380" cy="285" r="3" className="world-map-dot" style={{ fill: 'rgb(231, 111, 81)' }} />
-      <text x="380" y="273" textAnchor="middle" className="world-map-label">Brazil</text>
-    </svg>
-  )
-}
 
 export default function Experience() {
   return (
@@ -48,8 +36,43 @@ export default function Experience() {
         <h2 className="experience-title">Career Journey</h2>
       </div>
 
-      <div className="experience-map-wrapper">
-        <WorldMap />
+      <div className="career-map">
+        <div className="career-map__inner">
+          <img className="career-map__bg" alt="" aria-hidden="true" draggable="false" src="/assets/world-map.svg" />
+          <svg viewBox="0 0 2000 857" className="career-map__overlay" role="img" aria-label="Career journey map showing work and education locations in Brazil">
+            <path d="M 718 560 Q 750 580 780 555" fill="none" stroke="#e76f51" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+            <path d="M 780 555 Q 810 530 820 510" fill="none" stroke="#2a9d8f" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+            <path d="M 820 510 Q 760 490 700 540" fill="none" stroke="#e9c46a" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+
+            <g>
+              <circle className="career-map__pulse" cx="718" cy="560" r="12" fill="none" stroke="#e76f51" strokeWidth="1.5" />
+              <circle cx="718" cy="560" r="10" fill="none" stroke="#e76f51" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="718" cy="560" r="5" fill="#e76f51" />
+              <text x="718" y="590" textAnchor="middle" className="career-map__city-label">Matipó</text>
+            </g>
+
+            <g>
+              <circle className="career-map__pulse" cx="780" cy="555" r="12" fill="none" stroke="#2a9d8f" strokeWidth="1.5" />
+              <circle cx="780" cy="555" r="10" fill="none" stroke="#2a9d8f" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="780" cy="555" r="5" fill="#2a9d8f" />
+              <text x="800" y="550" textAnchor="start" className="career-map__city-label">Belo Horizonte</text>
+            </g>
+
+            <g>
+              <circle className="career-map__pulse" cx="820" cy="510" r="12" fill="none" stroke="#e9c46a" strokeWidth="1.5" />
+              <circle cx="820" cy="510" r="10" fill="none" stroke="#e9c46a" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="820" cy="510" r="5" fill="#e9c46a" />
+              <text x="820" y="492" textAnchor="middle" className="career-map__city-label">Brasília</text>
+            </g>
+
+            <g>
+              <circle className="career-map__pulse" cx="700" cy="540" r="12" fill="none" stroke="#9b5de5" strokeWidth="1.5" />
+              <circle cx="700" cy="540" r="10" fill="none" stroke="#9b5de5" strokeWidth="1" opacity="0.3" />
+              <circle className="career-map__pin" cx="700" cy="540" r="5" fill="#9b5de5" />
+              <text x="678" y="535" textAnchor="end" className="career-map__city-label">São Paulo</text>
+            </g>
+          </svg>
+        </div>
       </div>
 
       <div className="experience-layout">
