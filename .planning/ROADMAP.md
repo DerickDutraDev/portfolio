@@ -19,10 +19,13 @@ Polish and refine the existing portfolio website, starting with aligning the ski
   3. All interactive controller zones function correctly
   4. Skill categories display in consistent card/icon layout matching reference
   5. Responsive behavior preserved across breakpoints
-**Plans**: TBD (refined during planning)
+**Plans**: 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — Refine monitor idle state, add skill category grid, apply UI-SPEC CSS (typography/layout/colors/responsive)
 
 ## Progress
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Skills Section UI Refinement | 0/0 | Not started | - |
+| 1. Skills Section UI Refinement | 0/1 | Not started | - |
