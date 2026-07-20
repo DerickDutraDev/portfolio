@@ -38,6 +38,13 @@ body {
   overflow-x: hidden;
 }
 
+.app {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
 .custom-cursor-active,
 .custom-cursor-active *,
 .custom-cursor-active *::before,
@@ -97,15 +104,18 @@ body {
   transition: all 300ms var(--ease-smooth);
 }
 
-.navbar--scrolled {
-  background-color: rgba(255, 250, 255, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
+.navbar--scrolled .navbar-inner {
+  background-color: rgba(255, 250, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  margin-top: 0.5rem;
+  height: calc(100% - 1rem);
 }
 
-.section-dark .navbar--scrolled {
-  background-color: rgba(23, 18, 25, 0.85);
+.section-dark .navbar--scrolled .navbar-inner {
+  background-color: rgba(23, 18, 25, 0.7);
 }
 
 .navbar-inner {
@@ -573,56 +583,6 @@ body {
   margin-top: 0.75rem;
   margin-bottom: 2rem;
   color: var(--text-primary);
-}
-
-.career-map {
-  margin-bottom: 3rem;
-}
-
-.career-map__inner {
-  position: relative;
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.career-map__bg {
-  width: 100%;
-  height: auto;
-  opacity: 0.35;
-  display: block;
-}
-
-.career-map__overlay {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.career-map__pulse {
-  animation: career-pulse 2s ease-in-out infinite;
-}
-
-@keyframes career-pulse {
-  0%, 100% {
-    opacity: 0.6;
-    transform-origin: center;
-  }
-  50% {
-    opacity: 0.2;
-  }
-}
-
-.career-map__pin {
-  filter: drop-shadow(0 0 4px currentColor);
-}
-
-.career-map__city-label {
-  fill: var(--text-secondary);
-  font-family: var(--font-heading);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.03em;
 }
 
 .timeline {
@@ -1246,6 +1206,13 @@ body {
 /* =========================================
    TRACKPAD CAROUSEL
    ========================================= */
+/* Trackpad dark background - invert white icons */
+.trackpad-carousel--dark img[src*="github/ffffff"],
+.trackpad-carousel--dark img[src*="nextdotjs/ffffff"],
+.trackpad-carousel--dark img[src*="vercel/ffffff"] {
+  filter: brightness(0);
+}
+
 .trackpad-carousel {
   width: 100%;
   height: 100%;
@@ -1469,14 +1436,25 @@ body {
    CONTACT SECTION
    ========================================= */
 .contact-section {
-  min-height: 60vh;
+  min-height: 40vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-block: clamp(5rem, 8vw, 6.25rem);
+  padding-block: clamp(3rem, 5vw, 4rem);
   padding-inline: 1rem;
   scroll-margin-top: 5rem;
+}
+
+.contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-header {
+  margin-bottom: 1.25rem;
+  text-align: center;
 }
 
 .reveal-email {
@@ -1512,11 +1490,19 @@ body {
   transform: translateX(4px);
 }
 
+.reveal-email__label {
+  font-family: var(--font-body);
+}
+
+.reveal-email__address {
+  color: var(--accent);
+}
+
 .contact-socials {
   display: flex;
   align-items: center;
   gap: 2rem;
-  margin-top: 3rem;
+  margin-top: 1.75rem;
 }
 
 .contact-social-link {
@@ -1539,9 +1525,99 @@ body {
    FOOTER
    ========================================= */
 .site-footer {
-  text-align: center;
-  font-size: 0.875rem;
-  padding: 1rem;
   background-color: #171219;
   color: rgba(255, 255, 255, 0.4);
+  padding: 2rem 1.5rem 1rem;
+  font-family: var(--font-body);
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-logo {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fffaff;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  transition: color 200ms var(--ease-smooth);
+}
+
+.footer-logo:hover {
+  color: var(--accent);
+}
+
+.footer-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+.footer-name {
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: rgba(255, 250, 255, 0.8);
+}
+
+.footer-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: rgba(255, 250, 255, 0.4);
+  letter-spacing: 0.02em;
+}
+
+.footer-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 250, 255, 0.08) 20%,
+    rgba(255, 250, 255, 0.08) 80%,
+    transparent
+  );
+  margin: 1.25rem 0 0.75rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+.footer-built {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: rgba(255, 250, 255, 0.3);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    padding: 1.5rem 1.25rem 1rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
 }

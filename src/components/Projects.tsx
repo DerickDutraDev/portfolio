@@ -1,27 +1,25 @@
+import { SOCIAL } from '../config'
+
 const projects = [
   {
     title: 'Featured Project',
     description: 'Description of your main project. Replace this text with details of your most important project and the problems it solves.',
     tech: ['React', 'TypeScript', 'Node.js'],
-    link: 'https://github.com/DerickDutraDev',
   },
   {
     title: 'Fullstack Project',
     description: 'Another interesting project that showcases your fullstack skills. Add details about what it does and the technologies used.',
     tech: ['Python', 'React', 'PostgreSQL'],
-    link: 'https://github.com/DerickDutraDev',
   },
   {
     title: 'Backend Project',
     description: 'A backend-focused project demonstrating your expertise in APIs, databases, and software architecture.',
     tech: ['Node.js', 'Express', 'MongoDB'],
-    link: 'https://github.com/DerickDutraDev',
   },
   {
     title: 'Frontend Project',
     description: 'A frontend-focused project with a modern, responsive, and accessible interface for all devices.',
     tech: ['React', 'CSS', 'TypeScript'],
-    link: 'https://github.com/DerickDutraDev',
   },
 ]
 
@@ -39,7 +37,7 @@ export default function Projects() {
           {projects.map((p, i) => (
             <a
               key={i}
-              href={p.link}
+              href={SOCIAL.github.url}
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="link"
@@ -61,7 +59,7 @@ export default function Projects() {
 
         <div className="projects-view-all">
           <a
-            href="https://github.com/DerickDutraDev"
+            href={SOCIAL.github.url}
             target="_blank"
             rel="noopener noreferrer"
             data-cursor="link"
