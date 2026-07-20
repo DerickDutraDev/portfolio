@@ -571,8 +571,38 @@ body {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   margin-top: 0.75rem;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
   color: var(--text-primary);
+}
+
+.experience-map-wrapper {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  opacity: 0.6;
+}
+
+.world-map {
+  width: 100%;
+  height: auto;
+}
+
+.world-map-line {
+  stroke: var(--text-secondary);
+  stroke-width: 0.5;
+  fill: none;
+  opacity: 0.4;
+}
+
+.world-map-dot {
+  opacity: 0.9;
+}
+
+.world-map-label {
+  fill: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 7px;
+  letter-spacing: 0.05em;
+  opacity: 0.6;
 }
 
 .timeline {
@@ -640,20 +670,32 @@ body {
   margin-bottom: 0.125rem;
 }
 
-.timeline-location {
-  font-family: var(--font-body);
-  font-size: 0.75rem;
-  color: var(--text-secondary);
-  margin-top: 0.25rem;
-  margin-bottom: 0.75rem;
-}
-
 .timeline-desc {
   font-family: var(--font-body);
   font-size: 0.875rem;
   color: var(--text-secondary);
   line-height: 1.6;
   max-width: 65ch;
+  margin-top: 0.75rem;
+}
+
+.timeline-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.timeline-tech-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 2px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.timeline-tech-icon:hover {
+  opacity: 1;
 }
 
 .education-sidebar {
