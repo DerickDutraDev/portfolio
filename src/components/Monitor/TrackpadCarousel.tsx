@@ -1,34 +1,11 @@
-import { useEffect, useState } from 'react'
 import { useController } from '../../context/ControllerContext'
 
 export default function TrackpadCarousel() {
-  const { currentCategory, categories, selectedItemIndex } = useController()
-  const [categoryIndex, setCategoryIndex] = useState(0)
-  const [cyclingIndex, setCyclingIndex] = useState(0)
+  const { currentCategory, categories, selectedItemIndex, cyclingIndex, cyclingCategoryIndex } = useController()
 
   const itemIndex = currentCategory ? selectedItemIndex : cyclingIndex
-  const activeCategory = currentCategory || categories[categoryIndex]
+  const activeCategory = currentCategory || categories[cyclingCategoryIndex]
   const currentItem = activeCategory?.items[itemIndex]
-
-  useEffect(() => {
-    if (currentCategory) return
-    const interval = setInterval(() => {
-      setCyclingIndex((prev) => {
-        const nextItem = prev + 1
-        if (nextItem >= categories[categoryIndex].items.length) {
-          setCategoryIndex((c) => (c + 1) % categories.length)
-          return 0
-        }
-        return nextItem
-      })
-    }, 2000)
-
-    return () => clearInterval(interval)
-  }, [currentCategory, categoryIndex, categories])
-
-  useEffect(() => {
-    setCyclingIndex(0)
-  }, [activeCategory?.id])
 
   if (!currentItem) return null
 
